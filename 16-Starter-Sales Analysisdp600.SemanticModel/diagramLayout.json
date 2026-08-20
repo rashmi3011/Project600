@@ -5,7 +5,7 @@
       "ordinal": 0,
       "scrollPosition": {
         "x": 0,
-        "y": 68.571428571428569
+        "y": 0
       },
       "nodes": [
         {
@@ -99,19 +99,6 @@
           "nodeLineageTag": "7d2bb797-a22f-4f92-93c2-336cc56df79c",
           "size": {
             "height": 200,
-            "width": 234
-          },
-          "zIndex": 0
-        },
-        {
-          "location": {
-            "x": 325.99220736403987,
-            "y": 541.09941400453954
-          },
-          "nodeIndex": "Salesperson (Performance)",
-          "nodeLineageTag": "30cafbe7-1db4-40f7-a023-2211b63f024f",
-          "size": {
-            "height": 300,
             "width": 234
           },
           "zIndex": 0
