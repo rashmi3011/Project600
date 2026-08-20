@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "16-Starter-Sales Analysisdp600"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ac1bbeba-c56a-4925-a616-3405444d3a6e"
+  }
+}
